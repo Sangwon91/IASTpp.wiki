@@ -1,1 +1,1 @@
-Welcome to the IASTpp wiki!
+# IAST++ User Manual (v1.0.0)
